@@ -14,7 +14,7 @@ O estudo desenvolve e avalia modelos preditivos de *machine learning* (Árvore d
 
 ## Como citar
 
-> Oliveira, H. P. de. 2026. Predição da inadimplência de parcelamentos de dívidas tributárias. Trabalho de Conclusão de Curso (MBA em Data Science e Analytics) — USP/Esalq, Piracicaba. Material suplementar disponível em: https://github.com/HumbertoDSA/tcc-parcelamentos-icms DOI: \\\[DOI Zenodo, quando gerado].
+> Oliveira, H. P. de. 2026. Predição da inadimplência de parcelamentos de dívidas tributárias. Trabalho de Conclusão de Curso (MBA em Data Science e Analytics) — USP/Esalq, Piracicaba. Material suplementar disponível em: https://github.com/HumbertoDSA/tcc-parcelamentos-icms DOI: 10.5281/zenodo.21939346.
 
 Um arquivo `CITATION.cff` acompanha o repositório; o GitHub exibe automaticamente o botão "Cite this repository".
 
