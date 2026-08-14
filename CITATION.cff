@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se utilizar este material, cite conforme indicado abaixo."
+title: "Predição da inadimplência de parcelamentos de dívidas tributárias — Material Suplementar"
+type: dataset
+authors:
+  - family-names: "Oliveira"
+    given-names: "Humberto Pinheiro"
+    name-particle: "de"
+version: 1.0.0
+date-released: 2026-08-11
+url: "https://github.com/HumbertoDSA/tcc-parcelamentos-icms.git"
+# doi: "10.5281/zenodo.XXXXXXX"  # descomentar após gerar o DOI no Zenodo
+keywords:
+  - administração tributária
+  - aprendizado de máquina
+  - classificação binária
+  - XGBoost
+  - recuperação fiscal
