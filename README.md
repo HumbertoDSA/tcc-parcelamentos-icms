@@ -23,8 +23,8 @@ Um arquivo `CITATION.cff` acompanha o repositório; o GitHub exibe automaticamen
 │   ├── LEGENDAS.md              Legendas completas, fontes e correspondência com o artigo
 │   ├── conceituais/             Figuras S1 e S2, citadas no texto do artigo
 │   ├── exploratoria/            Análise exploratória (correlação, distribuições, boxplot)
-│   ├── modelos\\\_com\\\_variavel/    Modelos com a variável Quantidade de Parcelas
-│   ├── modelos\\\_sem\\\_variavel/    Modelos sem a variável Quantidade de Parcelas
+│   ├── modelos_com_variavel/    Modelos com a variável Quantidade de Parcelas
+│   ├── modelos_sem_variavel/    Modelos sem a variável Quantidade de Parcelas
 │   └── shap/                    Análises de interpretabilidade SHAP (exclusivas do repositório)
 ├── tabelas/                     Tabelas suplementares (valores atípicos, métricas detalhadas)
 ├── codigo/                      Scripts de modelagem, avaliação e geração das figuras
@@ -40,8 +40,8 @@ As figuras estão em PNG a 300 dpi. Figuras marcadas com ↔ em `figuras/LEGENDA
 |-|-|
 |`figuras/conceituais/` (S1, S2)|Material e Métodos — estruturas conceituais do Random Forest e do Gradient Boosting|
 |`figuras/exploratoria/`|Resultados e Discussão — análise exploratória e descritiva do valor da dívida parcelada|
-|`figuras/modelos\\\_com\\\_variavel/`|Figuras 3–5 e Tabela 4 — modelos com a variável Quantidade de Parcelas|
-|`figuras/modelos\\\_sem\\\_variavel/`|Figuras 6–8 e Tabela 7 — modelos sem a variável Quantidade de Parcelas|
+|`figuras/modelos_com_variavel/`|Figuras 3–5 e Tabela 4 — modelos com a variável Quantidade de Parcelas|
+|`figuras/modelos_sem_variavel/`|Figuras 6–8 e Tabela 7 — modelos sem a variável Quantidade de Parcelas|
 |`figuras/shap/`|Material complementar de interpretabilidade (ver nota abaixo)|
 |`tabelas/`|Análise exploratória — tratamento de valores atípicos|
 |`codigo/`|Material e Métodos — fluxo de preparação, otimização e avaliação|
@@ -60,7 +60,7 @@ Ambiente Python 3.10+. Instalação das dependências:
 pip install -r requirements.txt
 ```
 
-Os scripts em `codigo/` seguem a ordem do fluxo metodológico do artigo: preparação dos dados, otimização de hiperparâmetros via GridSearchCV (validação cruzada estratificada, k = 5, refit orientado ao recall da classe cancelado), avaliação comparativa, análises de interpretabilidade SHAP e aplicação à carteira ativa. Os scripts `fig\\\_s1\\\_random\\\_forest.py` e `fig\\\_s2\\\_gradient\\\_boosting.py` geram as figuras conceituais S1 e S2.
+Os scripts em `codigo/` seguem a ordem do fluxo metodológico do artigo: preparação dos dados, otimização de hiperparâmetros via GridSearchCV (validação cruzada estratificada, k = 5, refit orientado ao recall da classe cancelado), avaliação comparativa, análises de interpretabilidade SHAP e aplicação à carteira ativa. Os scripts `fig_s1_random_forest.py` e `fig_s2_gradient_boosting.py` geram as figuras conceituais S1 e S2.
 
 ## Licença
 
