@@ -2,9 +2,11 @@
 
 Material suplementar do Trabalho de Conclusão de Curso apresentado ao MBA em Data Science e Analytics da USP/Esalq (2026).
 
-**Autor:** Humberto Pinheiro de Oliveira
-**Título do trabalho:** Predição da inadimplência de parcelamentos de dívidas tributárias
-**Instituição:** MBA USP/Esalq — Data Science e Analytics
+**Autor:** Humberto Pinheiro de Oliveira  
+
+**Título do trabalho:** Predição da inadimplência de parcelamentos de dívidas tributárias  
+
+**Instituição:** MBA USP/Esalq — Data Science e Analytics  
 
 ## Sobre o trabalho
 
@@ -12,7 +14,7 @@ O estudo desenvolve e avalia modelos preditivos de *machine learning* (Árvore d
 
 ## Como citar
 
-> Oliveira, H. P. de. 2026. Predição da inadimplência de parcelamentos de dívidas tributárias. Trabalho de Conclusão de Curso (MBA em Data Science e Analytics) — USP/Esalq, Piracicaba. Material suplementar disponível em: https://github.com/HumbertoDSA/tcc-parcelamentos-icms.git. DOI: \\\[DOI Zenodo, quando gerado].
+> Oliveira, H. P. de. 2026. Predição da inadimplência de parcelamentos de dívidas tributárias. Trabalho de Conclusão de Curso (MBA em Data Science e Analytics) — USP/Esalq, Piracicaba. Material suplementar disponível em: https://github.com/HumbertoDSA/tcc-parcelamentos-icms DOI: \\\[DOI Zenodo, quando gerado].
 
 Um arquivo `CITATION.cff` acompanha o repositório; o GitHub exibe automaticamente o botão "Cite this repository".
 
@@ -36,15 +38,15 @@ As figuras estão em PNG a 300 dpi. Figuras marcadas com ↔ em `figuras/LEGENDA
 
 ## Correspondência com o artigo
 
-|Grupo no repositório|Remissão no artigo (versão revisada)|
-|-|-|
-|`figuras/conceituais/` (S1, S2)|Material e Métodos — estruturas conceituais do Random Forest e do Gradient Boosting|
-|`figuras/exploratoria/`|Resultados e Discussão — análise exploratória e descritiva do valor da dívida parcelada|
-|`figuras/modelos_com_variavel/`|Figuras 3–5 e Tabela 4 — modelos com a variável Quantidade de Parcelas|
-|`figuras/modelos_sem_variavel/`|Figuras 6–8 e Tabela 7 — modelos sem a variável Quantidade de Parcelas|
-|`figuras/shap/`|Material complementar de interpretabilidade (ver nota abaixo)|
-|`tabelas/`|Análise exploratória — tratamento de valores atípicos|
-|`codigo/`|Material e Métodos — fluxo de preparação, otimização e avaliação|
+| Grupo no repositório | Remissão no artigo (versão revisada) |
+|---|---|
+| [`figuras/conceituais/`](figuras/conceituais/) (S1, S2) | Material e Métodos — estruturas conceituais do Random Forest e do Gradient Boosting |
+| [`figuras/exploratoria/`](figuras/exploratoria/) | Resultados e Discussão — análise exploratória e descritiva do valor da dívida parcelada |
+| [`figuras/modelos_com_variavel/`](figuras/modelos_com_variavel/) | Figuras 3–5 e Tabela 4 — modelos com a variável Quantidade de Parcelas |
+| [`figuras/modelos_sem_variavel/`](figuras/modelos_sem_variavel/) | Figuras 6–8 e Tabela 7 — modelos sem a variável Quantidade de Parcelas |
+| [`figuras/shap/`](figuras/shap/) | Material complementar de interpretabilidade (ver nota abaixo) |
+| [`tabelas/`](tabelas/) | Análise exploratória — tratamento de valores atípicos |
+| [`codigo/`](codigo/) | Material e Métodos — fluxo de preparação, otimização e avaliação |
 
 **Nota sobre as análises SHAP:** constituem material complementar de interpretabilidade, não descrito no artigo, disponibilizado para aprofundamento do leitor sobre a contribuição das variáveis nas predições de cada modelo.
 
