@@ -9,7 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-08-11
 url: "https://github.com/HumbertoDSA/tcc-parcelamentos-icms"
-# doi: "10.5281/zenodo.XXXXXXX"  # descomentar após gerar o DOI no Zenodo
+doi: 10.5281/zenodo.21939346
 keywords:
   - administração tributária
   - aprendizado de máquina
